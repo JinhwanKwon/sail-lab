@@ -1,4 +1,4 @@
-# SAIL Lab V5.1 — GitHub Pages
+# SAIL Lab V5.2 — GitHub Pages
 
 京都教育大学 權研究室（生活工学研究室） · Synchrony, AI, and Learning Laboratory
 
@@ -23,3 +23,12 @@ All content pages are static HTML. Shared design in assets/style.css; navigation
 - Header lab display name: 權研究室 / Kwon Laboratory / 권 연구실. The official affiliation remains in the footer.
 - Removed the internal bibliography consolidation note in all three languages; all 55 records and filters are unchanged.
 - Slightly increased text size and kept the affiliation visible on smaller screens.
+
+## V5.2 SEO Edition
+
+- All 39 content pages have language-specific page titles and descriptions, absolute self-canonical URLs, reciprocal ja/en/ko and x-default alternates, Open Graph/Twitter metadata, and JSON-LD.
+- `sitemap.xml` lists the canonical 39 pages. The three legacy `research-life.html` redirects and the Google verification file are excluded.
+- Existing CSS, scripts, images, visible page bodies and publication data are unchanged. Directory URLs are canonical for each home page; existing relative navigation stays compatible with offline use.
+- Upload this update at the repository root without deleting existing files. Preserve `googlebedb5172aba847cb.html` already on GitHub; it is not replaced by this update.
+- Once GitHub Pages deployment is successful, submit `sitemap.xml` to the verified URL-prefix property in Google Search Console.
+- Do not treat `/sail-lab/robots.txt` as a host-level robots file; only `/robots.txt` at the origin controls that host.
