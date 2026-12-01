@@ -25,3 +25,19 @@ body{font-family:Inter,"Segoe UI","Noto Sans KR","Noto Sans JP","Hiragino Kaku G
 @media(min-width:1251px){.hero h1{font-size:clamp(27px,2.22vw,32px)}}
 @media(min-width:651px){.paper-figures:not(.single) .paper-figure:last-child:nth-child(odd){grid-column:1/-1;width:min(100%,800px);justify-self:center}}
 @media(max-width:360px){.brand img{width:33px;height:33px}.brand strong{font-size:19px}.brand small{font-size:7.5px}.lang{font-size:10px}.head{padding-inline:9px}.nav-toggle{padding:4px}.algorithm-grid{grid-template-columns:1fr}}
+
+/* V5.1: lab identity and a modest readability increase. */
+.uni{font-size:14px;line-height:1.35;padding-left:15px;max-width:220px;flex-shrink:0}
+.uni .uni-name{display:block;font-size:15px;font-weight:700;letter-spacing:-.015em}
+.uni small{font-size:12px;font-weight:500;margin-top:4px;line-height:1.35}
+body{font-size:16px}
+.area-card p{font-size:13.5px;line-height:1.6}
+.pub .summary{font-size:15px;line-height:1.75}
+.pub .authors,.pub .venue{font-size:14px}
+.pub h3{font-size:18px}
+.point p,.story-box p{font-size:15px}
+.footer p,.footer a{font-size:13px}
+@media(min-width:1251px){.head{gap:14px}.nav{gap:10px}.uni{max-width:210px}}
+@media(max-width:1250px){.head{flex-wrap:wrap;row-gap:3px}.uni{display:flex;align-items:baseline;gap:10px;flex:0 0 100%;order:4;border-left:0;border-top:1px solid var(--line);padding:6px 0 0;max-width:none}.uni .uni-name{font-size:14px}.uni small{margin:0;font-size:11px}}
+@media(max-width:650px){body{font-size:15px}.area-card p{font-size:13px}.pub h3{font-size:17px}.uni{gap:7px;flex-wrap:wrap;padding-top:5px}.uni .uni-name{font-size:13px}.uni small{font-size:10px}.point p,.story-box p{font-size:14px}.footer p,.footer a{font-size:12.5px}}
+@media(max-width:360px){.uni .uni-name{font-size:12px}.uni small{font-size:9.5px}}
