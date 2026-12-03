@@ -32,3 +32,12 @@ All content pages are static HTML. Shared design in assets/style.css; navigation
 - Upload this update at the repository root without deleting existing files. Preserve `googlebedb5172aba847cb.html` already on GitHub; it is not replaced by this update.
 - Once GitHub Pages deployment is successful, submit `sitemap.xml` to the verified URL-prefix property in Google Search Console.
 - Do not treat `/sail-lab/robots.txt` as a host-level robots file; only `/robots.txt` at the origin controls that host.
+
+
+## V5.3.1 - Publication narratives, V5.2 layout restored
+- Restores the exact V5.2 stylesheet and header layout at all viewport widths.
+- Retains every V5.3 publication summary (55 entries in each language) and corresponding research-page summary. No new publication text changes.
+- Stylesheet URL version is 5.3.1 to avoid stale V5.3 styles in browser caches.
+- All bibliographic metadata, DOI links, filters, images, and V5.2 SEO settings remain unchanged.
+- Upload the update ZIP contents to the existing repository root. Compatible with both V5.2 and V5.3. Keep the live Google verification HTML file; it is not included in this local-source backup.
+- Sitemap URLs have not changed; no resubmission is required solely for this release.
