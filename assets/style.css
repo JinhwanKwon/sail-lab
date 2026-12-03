@@ -41,3 +41,13 @@ body{font-size:16px}
 @media(max-width:1250px){.head{flex-wrap:wrap;row-gap:3px}.uni{display:flex;align-items:baseline;gap:10px;flex:0 0 100%;order:4;border-left:0;border-top:1px solid var(--line);padding:6px 0 0;max-width:none}.uni .uni-name{font-size:14px}.uni small{margin:0;font-size:11px}}
 @media(max-width:650px){body{font-size:15px}.area-card p{font-size:13px}.pub h3{font-size:17px}.uni{gap:7px;flex-wrap:wrap;padding-top:5px}.uni .uni-name{font-size:13px}.uni small{font-size:10px}.point p,.story-box p{font-size:14px}.footer p,.footer a{font-size:12.5px}}
 @media(max-width:360px){.uni .uni-name{font-size:12px}.uni small{font-size:9.5px}}
+
+/* V5.3.2: language-aware typography. Prefer regional CJK glyphs, keeping Latin faces. */
+:root{
+  --sail-font-ja:Inter,"Segoe UI","Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,"MS PGothic",sans-serif;
+  --sail-font-ko:Inter,"Segoe UI","Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic","NanumGothic",sans-serif;
+  --sail-font-en:Inter,"Segoe UI","Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+html[lang="ja"] body,body [lang="ja"]{font-family:var(--sail-font-ja)}
+html[lang="ko"] body,body [lang="ko"]{font-family:var(--sail-font-ko)}
+html[lang="en"] body,body [lang="en"]{font-family:var(--sail-font-en)}

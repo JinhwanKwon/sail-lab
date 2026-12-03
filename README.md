@@ -41,3 +41,9 @@ All content pages are static HTML. Shared design in assets/style.css; navigation
 - All bibliographic metadata, DOI links, filters, images, and V5.2 SEO settings remain unchanged.
 - Upload the update ZIP contents to the existing repository root. Compatible with both V5.2 and V5.3. Keep the live Google verification HTML file; it is not included in this local-source backup.
 - Sitemap URLs have not changed; no resubmission is required solely for this release.
+
+## V5.3.2 - Language-aware typography
+- The previous common font stack preferred Noto Sans KR ahead of Noto Sans JP. This release explicitly uses language-specific CJK fallbacks (Japanese for ja, Korean for ko), retaining Inter and Segoe UI for Latin text. English pages retain Latin-first typography.
+- Original Japanese bibliographic headings, author lines and journal lines in English/Korean pages are annotated as Japanese when identifiable from their text. No text, publication data, font sizes, layout rules, SEO, or sitemap changes.
+- No new font files or external webfont dependencies. Actual font availability depends on the device; install a Japanese system font if none is available.
+- The stylesheet URL is versioned 5.3.2 on all 39 pages. Upload the update ZIP at the repository root; preserve the live Google verification file (not included in this local backup). No sitemap resubmission needed for this typography-only release.
