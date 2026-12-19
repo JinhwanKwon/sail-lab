@@ -77,3 +77,6 @@ All content pages are static HTML. Shared design in assets/style.css; navigation
 
 ## V5.4.5 — Projects overview — 2026-12-19
 - Places the updated LEL five-area panorama directly before project cards in JA/EN/KO Projects pages. Responsive uncropped image with full-size link, localized alt text and caption. Replaces the mid-page Synchrony Vision block; original published figures retained in dedicated research pages. No changes to project cards, navigation, SEO, sitemap or Google verification. No deployment.
+
+## V5.4.6 — Diagnostics news wording — 2026-12-19
+- Updates the Diagnostics 2026 headline in Home and News in JA/EN/KO and the News summary to emphasize nonverbal communication in ASD and the distinction between movement quantity and partner-specific temporal coupling. The approved Japanese wording is retained verbatim; translations preserve its meaning. Scientific summaries, figures and all other content remain unchanged.
