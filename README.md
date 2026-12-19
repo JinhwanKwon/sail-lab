@@ -47,3 +47,33 @@ All content pages are static HTML. Shared design in assets/style.css; navigation
 - Original Japanese bibliographic headings, author lines and journal lines in English/Korean pages are annotated as Japanese when identifiable from their text. No text, publication data, font sizes, layout rules, SEO, or sitemap changes.
 - No new font files or external webfont dependencies. Actual font availability depends on the device; install a Japanese system font if none is available.
 - The stylesheet URL is versioned 5.3.2 on all 39 pages. Upload the update ZIP at the repository root; preserve the live Google verification file (not included in this local backup). No sitemap resubmission needed for this typography-only release.
+
+
+## V5.4 Research Update — 2026-12-18
+- Adds the 17 December 2026 Diagnostics article to Home, Publications (56 records per language), research-asd, research-social, Projects and News in ja/en/ko.
+- Uses the published 30-page PDF, including original Figures 1, 3 and 4 (see ASSET_SOURCES.md). Distinguishes movement amount and temporal coupling; documents reuse of the earlier dyads and limits of inference.
+- Base: live GitHub main commit 460d4c3004a621bf49e0179a7fda6a18fbe178aa (V5.3.2). CSS, JS, typography, canonical URLs, language alternates, sitemap, existing images and Google verification unchanged. Additive ScholarlyArticle JSON-LD on Publications.
+- Upload the update ZIP contents at repository root after approval; never remove existing files. Full ZIP includes the original Google verification file. No GitHub changes have been made.
+
+
+## V5.4.1 Research Update — 2026-12-18
+- Removes the standalone Diagnostics callout from Home (news announcement retained). Replaces the study narrative in Publications, ASD Research and Social Interaction & Synchrony with the approved concise two-paragraph text in ja/en/ko. Updates the Autism & Dyadic Communication project sentence.
+- ASD Research: Figures 1, 2, 4; Social Interaction & Synchrony: Figures 2, 4. Responsive figure sizing scoped to these entries. Existing layout, fonts, SEO, sitemap and Google verification retained.
+- Update ZIP is cumulative against the live V5.3.2 base; upload only after approval.
+
+## V5.4.2 — Navigation & language selector — 2026-12-19
+- All 39 localized content pages use the navigation order Home, Research, Projects, Publications, Members, Teaching, News, Contact. The current-page indicator and all link targets are unchanged.
+- JP / EN / KR use the same Latin font stack (Arial first), weight, responsive size and fixed equal button width. Body typography and language-specific fallback fonts remain unchanged.
+- CSS version query updated to 5.4.2 on all 39 pages to avoid stale stylesheet caching.
+- V5.4.1 research contents, figures, links, sitemap and Google verification retained. Review before publishing; cumulative update ZIP targets the previously verified V5.3.2 base.
+
+## V5.4.3 — High-resolution Figure 4 — 2026-12-19
+- Replaces Diagnostics 2026 Figure 4 with author-supplied high-resolution original (4260 × 1860, lossless WebP) for ASD and Social research pages in all three languages. Figure 4 is centered, capped at 700px, responsive, and clickable for full-resolution viewing. Cache-busted asset URL. All other content and design unchanged.
+- No deployment until approval.
+
+## V5.4.4 — AI in Medicine benchmark figure — 2026-12-19
+- Add published Figure 1 to ASD Research (JA/EN/KO). Figures 1 and 2 are paired on desktop; Figure 3 sits centered below. Existing responsive grid stacks all three on mobile. Figure 1 links to the full-resolution asset. No other page content changed.
+- Projects imagery/layout remains unchanged pending approval of the LEL panorama proposal. No deployment.
+
+## V5.4.5 — Projects overview — 2026-12-19
+- Places the updated LEL five-area panorama directly before project cards in JA/EN/KO Projects pages. Responsive uncropped image with full-size link, localized alt text and caption. Replaces the mid-page Synchrony Vision block; original published figures retained in dedicated research pages. No changes to project cards, navigation, SEO, sitemap or Google verification. No deployment.
